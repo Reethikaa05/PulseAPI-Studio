@@ -1,0 +1,36 @@
+# Virtual environments
+backend/.venv/
+.venv/
+env/
+venv/
+ENV/
+
+# Database files
+backend/postman_clone.db
+*.db
+*.sqlite
+
+# Python cache files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Node.js dependencies
+frontend/node_modules/
+node_modules/
+
+# Next.js build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Local env files
+frontend/.env.local
+frontend/.env.*.local
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
