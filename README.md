@@ -5,6 +5,9 @@ into collections, manage environments/variables, inspect live responses, and bro
 request history — built with **Next.js (TypeScript)** on the frontend and
 **FastAPI + SQLite** on the backend.
 
+⚡ **Live Demo**: [https://pulse-api-studio.vercel.app](https://pulse-api-studio.vercel.app/)  
+🔌 **Backend API / Docs**: [https://pulseapi-studio.onrender.com/docs](https://pulseapi-studio.onrender.com/docs)
+
 ---
 
 ## Application Screenshots
