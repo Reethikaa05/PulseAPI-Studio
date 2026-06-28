@@ -31,6 +31,10 @@ frontend/.env.*.local
 .env
 .env.local
 
+# Large media files
+*.mp4
+frontend/public/flower-arc.mp4
+
 # OS files
 .DS_Store
 Thumbs.db
